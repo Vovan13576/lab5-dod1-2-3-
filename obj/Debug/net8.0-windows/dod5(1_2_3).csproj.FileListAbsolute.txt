@@ -1,0 +1,16 @@
+C:\3 курс\1 семестр\Hio\dod5(1_2_3)\bin\Debug\net8.0-windows\dod5(1_2_3).exe
+C:\3 курс\1 семестр\Hio\dod5(1_2_3)\bin\Debug\net8.0-windows\dod5(1_2_3).deps.json
+C:\3 курс\1 семестр\Hio\dod5(1_2_3)\bin\Debug\net8.0-windows\dod5(1_2_3).runtimeconfig.json
+C:\3 курс\1 семестр\Hio\dod5(1_2_3)\bin\Debug\net8.0-windows\dod5(1_2_3).dll
+C:\3 курс\1 семестр\Hio\dod5(1_2_3)\bin\Debug\net8.0-windows\dod5(1_2_3).pdb
+C:\3 курс\1 семестр\Hio\dod5(1_2_3)\obj\Debug\net8.0-windows\dod5_1_2_3_.Form1.resources
+C:\3 курс\1 семестр\Hio\dod5(1_2_3)\obj\Debug\net8.0-windows\dod5(1_2_3).csproj.GenerateResource.cache
+C:\3 курс\1 семестр\Hio\dod5(1_2_3)\obj\Debug\net8.0-windows\dod5(1_2_3).GeneratedMSBuildEditorConfig.editorconfig
+C:\3 курс\1 семестр\Hio\dod5(1_2_3)\obj\Debug\net8.0-windows\dod5(1_2_3).AssemblyInfoInputs.cache
+C:\3 курс\1 семестр\Hio\dod5(1_2_3)\obj\Debug\net8.0-windows\dod5(1_2_3).AssemblyInfo.cs
+C:\3 курс\1 семестр\Hio\dod5(1_2_3)\obj\Debug\net8.0-windows\dod5(1_2_3).csproj.CoreCompileInputs.cache
+C:\3 курс\1 семестр\Hio\dod5(1_2_3)\obj\Debug\net8.0-windows\dod5(1_2_3).dll
+C:\3 курс\1 семестр\Hio\dod5(1_2_3)\obj\Debug\net8.0-windows\refint\dod5(1_2_3).dll
+C:\3 курс\1 семестр\Hio\dod5(1_2_3)\obj\Debug\net8.0-windows\dod5(1_2_3).pdb
+C:\3 курс\1 семестр\Hio\dod5(1_2_3)\obj\Debug\net8.0-windows\dod5(1_2_3).genruntimeconfig.cache
+C:\3 курс\1 семестр\Hio\dod5(1_2_3)\obj\Debug\net8.0-windows\ref\dod5(1_2_3).dll
